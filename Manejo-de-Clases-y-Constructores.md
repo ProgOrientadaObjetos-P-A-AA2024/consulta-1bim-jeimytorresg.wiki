@@ -1,4 +1,3 @@
-# Manejo de clases, constructores y uso de estructuras de datos (listas y tuplas) en Python
 ## Manejo de clases
 Las clases son un componente esencial de la programación orientada a objetos (POO) ya que permiten la creación de objetos reutilizables con características y comportamientos definidos. Para escribir código Python organizado, escalable y mantenible, es esencial dominar el manejo de clases.
 ### Crear una clase
